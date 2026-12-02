@@ -13,6 +13,7 @@ If you use this toolkit in your classroom or research, please cite **both** the 
 - [Module 2: Foundations + Critical Lens on the Data Science Lifecycle](./modules/module2-foundations-critical-lens)
 - [Module 3: Data Practices + Responsible Modeling](./modules/module3-data-practices-responsible-modeling)
 - [Module 4: Problem Framing + Scoping](./modules/module4-problem-framing-scoping)
+- [Module 5: Research Methods](./modules/module5-research-methods)
 
 ## Feedback (choose the easiest option)
 
